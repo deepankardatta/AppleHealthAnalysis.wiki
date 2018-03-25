@@ -1,2 +1,3 @@
 Welcome to the AppleHealthAnalysis wiki!
 
+[[Structure of exported data]]
