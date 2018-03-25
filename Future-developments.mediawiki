@@ -1,0 +1,7 @@
+* Get feedback on the code efficiency
+* Find someone to help make the code more efficient
+* If data parsing takes a long time think about a progress bar
+* Get some more built in reports
+* Work out if there is anymore useful data in the exported XML files to use
+* Shiny dashboard
+* Data comparisons
