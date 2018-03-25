@@ -1,7 +1,0 @@
-Apple Health data exported from an iPhone has the following files:
-
-* export.xml - an Apple Health XML file
-* export_cda.xml - data in Clinical Document Architecture (CDA) format
-
-==export_cda.xml==
-This is generated to the [https://en.wikipedia.org/wiki/Clinical_Document_Architecture Clinical Document Architecture] format.
