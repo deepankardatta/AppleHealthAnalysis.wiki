@@ -1,8 +1,9 @@
 Welcome to the AppleHealthAnalysis wiki! This will be an evolving guide to the use of the R package.
 
-[[Introduction]]
-[[Structure of exported data]]
-[[How the package was made]]
-[[Memory requirements]]
-[[How to use]]
-[[Future developments]]
+* [[Introduction]]
+* [[Structure of exported data]]
+* [[How the package was made]]
+* [[Memory requirements]]
+* [[How to use]]
+* [[Future developments]]
+* [[References]]
